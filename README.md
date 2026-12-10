@@ -1,2 +1,2 @@
-# IBM-AIML_Project
-Sentiment Analysis of Resturant Reviews
+# Sentiment Analysis of Restaurant Reviews
+
